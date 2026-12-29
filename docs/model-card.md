@@ -2,6 +2,7 @@
 model_name: FeiYing-9B-Demo
 base_model: Qwen/Qwen3.5-9B
 base_model_relation: finetune
+license: apache-2.0
 library_name: transformers
 pipeline_tag: image-text-to-text
 tags:
@@ -122,4 +123,8 @@ We counted traces before splitting them into training and validation sets. Each 
 
 On unfamiliar interfaces and longer tasks, the agent can misread a screen, repeat an action, miscalculate a total or miss a correction. A generated DONE does not verify success. Use isolated test sites and independent state checks. Require explicit human confirmation for consequential submissions. Keep sensitive screenshots, credentials and private user text out of traces.
 
-The [Apache-2.0 license](../LICENSE) in this repository covers the FeiYing code. The base model is published under [Apache-2.0](https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE). This card does not assign a license to the fine-tuned checkpoint. No source datasets or training trajectories are distributed here.
+## License
+
+The [FeiYing code](../LICENSE) and [FeiYing-9B-Demo weights](https://huggingface.co/Mumuthanks/FeiYing-9B-Demo/blob/main/LICENSE) are released under the Apache License 2.0. We fine-tuned [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) and restored the original MTP tensors after training. The base model is also licensed under [Apache-2.0](https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE).
+
+Third-party datasets retain their own terms. No source datasets or training trajectories are distributed here.

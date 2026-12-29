@@ -143,4 +143,4 @@ FeiYing draws on Lumine 2 for hierarchical memory and on real-time agents such a
 
 ## License
 
-The code in this repository is licensed under the [Apache License 2.0](LICENSE). This license does not cover the FeiYing-9B-Demo fine-tuned weights or third-party datasets. See the [model card](docs/model-card.md#limitations-and-use) for checkpoint licensing information.
+The [code](LICENSE) and [FeiYing-9B-Demo weights](https://huggingface.co/Mumuthanks/FeiYing-9B-Demo/blob/main/LICENSE) are released under the Apache License 2.0. Third-party datasets retain their own terms.

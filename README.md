@@ -139,4 +139,4 @@ python tools/check.py --browser
 
 ## 许可证
 
-本仓库的代码采用 [Apache License 2.0](LICENSE)。该许可不涵盖 FeiYing-9B-Demo 微调权重或第三方数据集。权重许可信息请参阅[模型卡](docs/model-card.md#limitations-and-use)。
+本仓库的[代码](LICENSE)和 [FeiYing-9B-Demo 模型权重](https://huggingface.co/Mumuthanks/FeiYing-9B-Demo/blob/main/LICENSE)均采用 Apache License 2.0。第三方数据集遵循各自的许可条款。
