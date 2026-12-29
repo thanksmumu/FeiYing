@@ -1,0 +1,85 @@
+arm,repeat,task,wall_s,checks_passed,checks_total
+A,1,Procurement,48.808497292,8,8
+A,1,Ledger,14.502725380,5,6
+A,1,Provisioning,16.356082907,5,5
+A,1,Loading,5.034870574,1,1
+A,1,Quote pivot,11.540905148,1,1
+A,1,VIP pivot,7.631600038,1,1
+A,1,Spec pivot,7.053433377,0,1
+B,1,Procurement,22.898188452,8,8
+B,1,Ledger,7.693650833,6,6
+B,1,Provisioning,5.156501795,5,5
+B,1,Loading,1.692994448,0,1
+B,1,Quote pivot,3.844988069,1,1
+B,1,VIP pivot,6.091512315,1,1
+B,1,Spec pivot,4.564470254,0,1
+C,1,Procurement,23.477164521,4,8
+C,1,Ledger,4.848231262,5,6
+C,1,Provisioning,7.371051567,5,5
+C,1,Loading,1.687343848,0,1
+C,1,Quote pivot,5.681488790,1,1
+C,1,VIP pivot,5.804981010,0,1
+C,1,Spec pivot,2.867600449,0,1
+D,1,Procurement,14.379712862,8,8
+D,1,Ledger,4.748706720,5,6
+D,1,Provisioning,4.489623977,5,5
+D,1,Loading,2.329722481,1,1
+D,1,Quote pivot,2.918113828,1,1
+D,1,VIP pivot,3.134909374,1,1
+D,1,Spec pivot,1.875172647,0,1
+A,2,Procurement,49.683734792,8,8
+A,2,Ledger,15.767920405,5,6
+A,2,Provisioning,15.893219527,5,5
+A,2,Loading,4.794263182,1,1
+A,2,Quote pivot,10.982644644,1,1
+A,2,VIP pivot,9.373405793,1,1
+A,2,Spec pivot,7.222419747,0,1
+B,2,Procurement,34.547214504,7,8
+B,2,Ledger,6.663159282,5,6
+B,2,Provisioning,4.898410603,5,5
+B,2,Loading,1.713397926,0,1
+B,2,Quote pivot,3.941764232,1,1
+B,2,VIP pivot,4.014103937,1,1
+B,2,Spec pivot,4.640662814,0,1
+C,2,Procurement,21.176167491,4,8
+C,2,Ledger,5.385615132,5,6
+C,2,Provisioning,7.501143335,5,5
+C,2,Loading,1.691448944,0,1
+C,2,Quote pivot,9.220374549,1,1
+C,2,VIP pivot,5.180543057,1,1
+C,2,Spec pivot,2.956765476,0,1
+D,2,Procurement,14.887782532,8,8
+D,2,Ledger,4.704502372,5,6
+D,2,Provisioning,4.389619579,5,5
+D,2,Loading,2.320781856,1,1
+D,2,Quote pivot,2.961954614,1,1
+D,2,VIP pivot,3.171232420,1,1
+D,2,Spec pivot,1.913262032,0,1
+A,3,Procurement,53.436026282,7,8
+A,3,Ledger,12.817793647,4,6
+A,3,Provisioning,15.878655289,5,5
+A,3,Loading,4.749366452,1,1
+A,3,Quote pivot,11.053153308,1,1
+A,3,VIP pivot,7.463312158,1,1
+A,3,Spec pivot,6.117808271,0,1
+B,3,Procurement,35.572885789,7,8
+B,3,Ledger,6.538166379,6,6
+B,3,Provisioning,5.669606228,5,5
+B,3,Loading,1.730911040,0,1
+B,3,Quote pivot,3.737176545,1,1
+B,3,VIP pivot,6.478805078,0,1
+B,3,Spec pivot,4.469823332,0,1
+C,3,Procurement,30.611458083,7,8
+C,3,Ledger,5.549628856,6,6
+C,3,Provisioning,4.497922815,5,5
+C,3,Loading,1.701115535,0,1
+C,3,Quote pivot,12.917248758,0,1
+C,3,VIP pivot,6.441846865,0,1
+C,3,Spec pivot,2.832647808,0,1
+D,3,Procurement,13.568635550,6,8
+D,3,Ledger,4.831046829,5,6
+D,3,Provisioning,4.469587139,5,5
+D,3,Loading,2.372319138,1,1
+D,3,Quote pivot,2.975803510,1,1
+D,3,VIP pivot,3.115038160,1,1
+D,3,Spec pivot,1.906492205,0,1

@@ -1,0 +1,21 @@
+{
+  "model": "FeiYing-9B-Demo",
+  "training_version": "V3",
+  "step": 418,
+  "sha256": {
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "config.json": "cb1a0d3d7f169532311b6f5d5ee6a649c49667248878fdfe22f163dc16797070",
+    "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+    "model.safetensors.index.json": "eb67be6708ae8f2b579dbbd4a079f91181a05e564d23a941c93ec525930f891f",
+    "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+    "model-00001-of-00004.safetensors": "d22a5c11488b5ac81e15949e551420e9d823c5608d43660cab197b620d376537",
+    "model-00002-of-00004.safetensors": "b58a3ae56dba262aaad716e71843bec14c922232201d298329a5a4489d10dc28",
+    "model-00003-of-00004.safetensors": "1561db0103db852306a2bbbce06dfe1a7cae9b65dce60754d9e5f6da3b6eade6",
+    "model-00004-of-00004.safetensors": "d3f1fe2601c607e3908eeb97096f009e943bc9c207bd97fc81d69ec2de3414de",
+    "model-mtp.safetensors": "e9f83dae0fed4d0633fba652cd7eb942642491a283b11072c3cfc77731e0fae9"
+  }
+}

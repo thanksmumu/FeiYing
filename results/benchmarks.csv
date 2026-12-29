@@ -1,0 +1,45 @@
+benchmark,model_or_system,source,metric,score,scale
+Skydive-Arena,Skydive,MiniSkydive dcd095a,Studio,938,1000
+Skydive-Arena,Skydive,MiniSkydive dcd095a,Courier,1000,1000
+Skydive-Arena,Skydive,MiniSkydive dcd095a,12-task mean excluding That,799.8,1000
+Skydive-Arena,MiniSkydive,MiniSkydive dcd095a,Studio,889,1000
+Skydive-Arena,MiniSkydive,MiniSkydive dcd095a,Courier,934,1000
+Skydive-Arena,MiniSkydive,MiniSkydive dcd095a,12-task mean excluding That,463.2,1000
+Skydive-Arena,Baseline CUA,MiniSkydive dcd095a,Studio,841,1000
+Skydive-Arena,Baseline CUA,MiniSkydive dcd095a,Courier,753,1000
+Skydive-Arena,Baseline CUA,MiniSkydive dcd095a,12-task mean excluding That,360.5,1000
+Skydive-Arena,Open-Skydive,MiniSkydive dcd095a,Studio,306,1000
+Skydive-Arena,Open-Skydive,MiniSkydive dcd095a,Courier,307,1000
+Skydive-Arena,Open-Skydive,MiniSkydive dcd095a,12-task mean excluding That,235.0,1000
+Skydive-Arena,FeiYing-9B-Demo,local,Studio,774,1000
+Skydive-Arena,FeiYing-9B-Demo,local,Courier,736,1000
+Skydive-Arena,FeiYing-9B-Demo,local,12-task mean excluding That,230.8,1000
+Skydive-Arena,Freefall,MiniSkydive dcd095a,Studio,627,1000
+Skydive-Arena,Freefall,MiniSkydive dcd095a,Courier,285,1000
+Skydive-Arena,Freefall,MiniSkydive dcd095a,12-task mean excluding That,217.1,1000
+Skydive-Arena,GUI-Owl-1.5-32B,MiniSkydive dcd095a,Studio,14,1000
+Skydive-Arena,GUI-Owl-1.5-32B,MiniSkydive dcd095a,Courier,170,1000
+Skydive-Arena,GUI-Owl-1.5-32B,MiniSkydive dcd095a,12-task mean excluding That,51.8,1000
+Skydive-Arena,Qwen3-Omni-30B,MiniSkydive dcd095a,Studio,201,1000
+Skydive-Arena,Qwen3-Omni-30B,MiniSkydive dcd095a,Courier,59,1000
+Skydive-Arena,Qwen3-Omni-30B,MiniSkydive dcd095a,12-task mean excluding That,38.8,1000
+Skydive-Arena,OpenCUA-72B,MiniSkydive dcd095a,Studio,10,1000
+Skydive-Arena,OpenCUA-72B,MiniSkydive dcd095a,Courier,32,1000
+Skydive-Arena,OpenCUA-72B,MiniSkydive dcd095a,12-task mean excluding That,25.3,1000
+Skydive-Arena,MiniCPM-o 4.5,MiniSkydive dcd095a,Studio,0,1000
+Skydive-Arena,MiniCPM-o 4.5,MiniSkydive dcd095a,Courier,0,1000
+Skydive-Arena,MiniCPM-o 4.5,MiniSkydive dcd095a,12-task mean excluding That,13.3,1000
+ScreenSpot-Pro,Claude Opus 5.5,NorthCUA Table 6,box hit rate,88.1,100
+ScreenSpot-Pro,GPT-6.1 Sol,NorthCUA Table 6,box hit rate,81.2,100
+ScreenSpot-Pro,Gemini 4 Argon,NorthCUA Table 6,box hit rate,77.6,100
+ScreenSpot-Pro,MAI-UI-8B,ScreenSpot-Pro 6b9262b,box hit rate,65.7,100
+ScreenSpot-Pro,Seed-1.5-VL,ScreenSpot-Pro 6b9262b,box hit rate,60.9,100
+ScreenSpot-Pro,FeiYing-9B-Demo,local,box hit rate,49.15,100
+ScreenSpot-Pro,Qwen2.5-VL-32B-Instruct,ScreenSpot-Pro 6b9262b,box hit rate,48.0,100
+ScreenSpot-Pro,Qwen3.5-9B,local,box hit rate,47.38,100
+ScreenSpot-Pro,Operator,OSWorld-G / Jedi,box hit rate,36.6,100
+ScreenSpot-Pro,GPT5-minimal (resized),ScreenSpot-Pro 6b9262b,box hit rate,18.5,100
+ScreenSpot-Pro,GPT5-high (resized),ScreenSpot-Pro 6b9262b,box hit rate,6.0,100
+ScreenSpot-Pro,GPT-4o,ScreenSpot-Pro 6b9262b,box hit rate,0.8,100
+OSWorld-G (510 targets),FeiYing-9B-Demo,local,box hit rate,71.37,100
+OSWorld-G (510 targets),Qwen3.5-9B,local,box hit rate,66.67,100

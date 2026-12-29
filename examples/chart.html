@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Figure 2 · Edit a chart</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4fa;color:#18234a;font:16px system-ui}
+main{width:min(90%,844px);background:white;padding:32px 42px;margin:6vh auto;border:1px solid #dce1ee;border-radius:20px}
+header,footer,section{display:flex;align-items:center;justify-content:space-between;gap:16px}
+small{color:#6a7692;letter-spacing:2px;font-weight:600}
+h2{font-size:26px;margin:10px 0 0}
+#bars{height:222px;flex:1;display:flex;align-items:end;justify-content:space-evenly;border-bottom:1px solid #bdc4da;background:repeating-linear-gradient(0deg,#eef1f8 0 1px,transparent 1px 54px)}
+section{margin:30px 0 38px;gap:68px}
+i{background:var(--color,#ee7655);width:17%;position:relative;border-radius:7px 7px 0 0}
+i:after{content:attr(data-name);position:absolute;top:100%;width:100%;text-align:center;padding-top:7px;font:14px system-ui;color:#56607c}
+aside{width:188px}button{border:1px solid #d5dced;background:white;color:inherit;font:600 15px system-ui;cursor:pointer;border-radius:9px;padding:12px 24px}
+aside button{width:100%;text-align:left;margin-top:12px}aside button:before{display:inline-block;content:"";background:var(--swatch);width:12px;height:12px;border-radius:50%;margin-right:12px}
+button[aria-pressed=true]{outline:2px solid var(--swatch)}
+footer{padding-top:22px;border-top:1px solid #edf0f7}footer button{background:#1c46f5;color:white}output{color:#4d5e88}
+</style>
+<main>
+<header><div><small>FIGURE 2</small><h2>Daily throughput</h2></div><span>Draft</span></header>
+<section>
+<div id="bars"><i data-name="Mon" style="height:35%"></i><i data-name="Tue" style="height:66%"></i><i data-name="Wed" style="height:52%"></i><i data-name="Thu" style="height:89%"></i></div>
+<aside><small>BAR COLOR</small>
+<button style="--swatch:#335cf6">Blue</button>
+<button style="--swatch:#00996d">Green</button>
+</aside>
+</section>
+<footer><output>Current color · Coral</output><button id="save">Save figure</button></footer>
+</main>
+<script>
+const buttons = document.querySelectorAll('aside button')
+const statusLine = document.querySelector('output')
+let color = 'Coral'
+window.actions = []
+for (const b of buttons) b.onclick = () => {
+  color = b.textContent
+  window.actions.push(color)
+  document.querySelector('#bars').style.setProperty('--color', b.style.getPropertyValue('--swatch'))
+  for (const t of buttons) t.setAttribute('aria-pressed', String(b === t))
+  statusLine.textContent = 'Current color · ' + color
+}
+document.querySelector('#save').onclick = () => {
+  window.actions.push('Saved ' + color)
+  document.querySelector('header span').textContent = 'Saved'
+  statusLine.textContent = 'Saved ' + color
+}
+</script>
+</html>
